@@ -40,7 +40,7 @@ filterEmgData
 
 findStepEvents
 
-stepEventGui(<data directory>, <trial number>) (to validate and correct step events)
+stepEventGui(_data directory_, _trial number_) (to validate and correct step events)
 
 findRelevantDataStretches
     
