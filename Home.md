@@ -28,7 +28,7 @@ and number, e.g. 20160518_HR_resultsMarker.mat.
     scans for any .csv and attempts to import the contained data. Will store different 
     data types in different files, e.g. marker, forcplate, emg, labview.
 
-`saveSubjectInfoToFile(_height_, _weight_, _gender_)`
+`saveSubjectInfoToFile(<height>, _weight_, _gender_)`
     saves the provided info and some other parameters to subjectInfo.mat
 
 `processForceplateData`
