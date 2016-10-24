@@ -28,7 +28,7 @@ and number, e.g. 20160518_HR_resultsMarker.mat.
     scans for any .csv and attempts to import the contained data. Will store different 
     data types in different files, e.g. marker, forcplate, emg, labview.
 
-`saveSubjectInfoToFile(<height>, _weight_, _gender_)`
+`saveSubjectInfoToFile(<height>, <weight>, <gender>)`
     saves the provided info and some other parameters to subjectInfo.mat
 
 `processForceplateData`
@@ -40,7 +40,7 @@ and number, e.g. 20160518_HR_resultsMarker.mat.
 
 `findStepEvents`
 
-`stepEventGui(_data directory_, _trial number_)` (to validate and correct step events)
+`stepEventGui(<data directory>, <trial number>)` (to validate and correct step events)
 
 `findRelevantDataStretches`
     
