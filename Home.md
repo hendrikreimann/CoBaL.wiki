@@ -8,7 +8,7 @@ current directory.
 
 # File naming convention
 File names contain relevant information separated by underscores. The order is 
-1. date, 
+1. date,
 2. subject ID, 
 3. trial type, 
 4. trial number, 
@@ -27,29 +27,40 @@ and number, e.g. 20160518_HR_resultsMarker.mat.
 importCsv
     scans for any .csv and attempts to import the contained data. Will store different 
     data types in different files, e.g. marker, forcplate, emg, labview.
-saveSubjectInfoToFile(<height>, <weight>, <gender>)
+
+saveSubjectInfoToFile(_height_, _weight_, _gender_)
     saves the provided info and some other parameters to subjectInfo.mat
+
 processForceplateData
     takes forceplate data from either the labview data or the analog forceplate data if 
     available. Data is filtered and transformed into the A_cw frame.
+
 filterEmgData
     applies a sequence of filter and rectification to the EMG data
+
 findStepEvents
+
 stepEventGui(<data directory>, <trial number>) (to validate and correct step events)
+
 findRelevantDataStretches
     
 ## 2. For stimulus response paradigms
 analyzeStimulusResponse
+
 plotStimulusResponse
 
 ## 3. For unperturbed walking paradigms
 analyzeGaitParameters
+
 plotGaitParameters
 
 ## 4. For inverse kinematics and dynamics
 createModel
+
 markerToAngleTrajectories
+
 calculateKinematicVariables
+
 visualizeKinematics
 
 
