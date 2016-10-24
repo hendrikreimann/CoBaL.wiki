@@ -1,12 +1,12 @@
 README for the CoBaL walking code
 
-I. General Workflow
+# General Workflow
 Data is stored in files, either .csv for raw data or .mat for processed data. Each script 
 loads data from previous processing steps and saves output in new files. There is a 
 certain order in which scripts have to be called. All scripts will work on data in the
 current directory. 
 
-II. File naming convention
+# File naming convention
 File names contain relevant information separated by underscores. The order is 
 1. date, 
 2. subject ID, 
@@ -22,8 +22,8 @@ words starting with upper case.
 There are also summary files, containing data from many trials. These drop the trial type 
 and number, e.g. 20160518_HR_resultsMarker.mat.
 
-III. Processing steps
-1. General processing
+# Processing steps
+## 1. General processing
 importCsv
     scans for any .csv and attempts to import the contained data. Will store different 
     data types in different files, e.g. marker, forcplate, emg, labview.
@@ -38,15 +38,15 @@ findStepEvents
 stepEventGui(<data directory>, <trial number>) (to validate and correct step events)
 findRelevantDataStretches
     
-2. For stimulus response paradigms
+## 2. For stimulus response paradigms
 analyzeStimulusResponse
 plotStimulusResponse
 
-3. For unperturbed walking paradigms
+## 3. For unperturbed walking paradigms
 analyzeGaitParameters
 plotGaitParameters
 
-4. For inverse kinematics and dynamics
+## 4. For inverse kinematics and dynamics
 createModel
 markerToAngleTrajectories
 calculateKinematicVariables
