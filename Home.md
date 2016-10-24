@@ -24,44 +24,44 @@ and number, e.g. 20160518_HR_resultsMarker.mat.
 
 # Processing steps
 ## 1. General processing
-importCsv
+`importCsv`
     scans for any .csv and attempts to import the contained data. Will store different 
     data types in different files, e.g. marker, forcplate, emg, labview.
 
-saveSubjectInfoToFile(_height_, _weight_, _gender_)
+`saveSubjectInfoToFile(_height_, _weight_, _gender_)`
     saves the provided info and some other parameters to subjectInfo.mat
 
-processForceplateData
+`processForceplateData`
     takes forceplate data from either the labview data or the analog forceplate data if 
     available. Data is filtered and transformed into the A_cw frame.
 
-filterEmgData
+`filterEmgData`
     applies a sequence of filter and rectification to the EMG data
 
-findStepEvents
+`findStepEvents`
 
-stepEventGui(_data directory_, _trial number_) (to validate and correct step events)
+`stepEventGui(_data directory_, _trial number_)` (to validate and correct step events)
 
-findRelevantDataStretches
+`findRelevantDataStretches`
     
 ## 2. For stimulus response paradigms
-analyzeStimulusResponse
+`analyzeStimulusResponse`
 
-plotStimulusResponse
+`plotStimulusResponse`
 
 ## 3. For unperturbed walking paradigms
-analyzeGaitParameters
+`analyzeGaitParameters`
 
-plotGaitParameters
+`plotGaitParameters`
 
 ## 4. For inverse kinematics and dynamics
-createModel
+`createModel`
 
-markerToAngleTrajectories
+`markerToAngleTrajectories`
 
-calculateKinematicVariables
+`calculateKinematicVariables`
 
-visualizeKinematics
+`visualizeKinematics`
 
 
 
