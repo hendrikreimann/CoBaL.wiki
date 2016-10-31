@@ -6,7 +6,14 @@ loads data from previous processing steps and saves output in new files. There i
 certain order in which scripts have to be called. All scripts will work on data in the
 current directory. 
 
-# File naming convention
+# File/folder naming convention
+The code expects a certain file and folder structure and will not run if that is not met.
+
+## Folders
+* Make one folder for each subject. Use the subject code as name. Example: XYZ
+* Within the subject folder, make folders for the ascii data, name them `subject code`_`type`. Example: XYZ_marker
+
+## Files
 File names contain relevant information separated by underscores. The order is 
 1. date,
 2. subject ID, 
