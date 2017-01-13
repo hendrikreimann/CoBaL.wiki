@@ -88,7 +88,7 @@ OR
 
 `populationResults`
 
-## 4. For inverse kinematics and dynamics
+## 2. For inverse kinematics and dynamics
 `createModel`
 
 `markerToAngleTrajectories`
