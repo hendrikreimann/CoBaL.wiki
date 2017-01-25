@@ -80,20 +80,8 @@ Brief usage instructions:
 
 
 `findRelevantDataStretches`
-You can provide the stimulus paradigm as a name-value pair, e.g. ('stimulus', 'gvs'). Possible stimuli are 'none', 'visual', 'gvs'. Default is 'none'.
 
-`analyzeStimulusResponse` for paradigms with a perturbation
-OR
-`analyzeGaitParameters` for paradigms with only steady state walking
+`analyzeData`
 
-`populationResults`
-
-## 2. For inverse kinematics and dynamics
-`createModel`
-
-`markerToAngleTrajectories`
-
-`calculateKinematicVariables`
-
-`visualizeKinematics`
+`plotResults`
 
