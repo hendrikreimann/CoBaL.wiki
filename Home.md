@@ -35,4 +35,9 @@ All scripts are called from the subject folder. Most functions will process all 
 1. importAscii
 2. saveSubjectInfoToFile
 3. preprocessRawData
-4. calculateKinematicTrajectories <optional>
+4. calculateKinematicTrajectories [optional]
+5. findStepEvents
+6. findRelevantDataStretches
+7. stepEventGui
+8. analyzeData
+9. plotResults
