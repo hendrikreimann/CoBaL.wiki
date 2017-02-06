@@ -33,6 +33,6 @@ All scripts are called from the subject folder. Most functions will process all 
 # Order of processing is
 
 1. importAscii
-
-2. saveSubjectInfoToFil
-
+2. saveSubjectInfoToFile
+3. preprocessRawData
+4. calculateKinematicTrajectories <optional>
