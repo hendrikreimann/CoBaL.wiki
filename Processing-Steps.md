@@ -25,7 +25,7 @@ Data is read from the 'raw' folder, outputs are stored in the 'processed' folder
 
 `findRelevantDataStretches`
 
-`analyzeData` - Possible results include:
+`analyzeData` - Possible results (specified in studySettings.txt) include:
 * 'lheel_x_pos'
 * 'rheel_x_pos'
 * 'step_length'
