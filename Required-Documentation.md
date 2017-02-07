@@ -1,10 +1,10 @@
-#In 'Data' folder
-##studySettings.txt
+__ In 'Data' folder __
+_ studySettings.txt _
 
-##subjects.csv
+_ subjects.csv _
 
-#In 'Subject' folder
-##conditions.csv
+__ In 'Subject' folder __
+_ conditions.csv _
 
-##subjectSettings.txt
+_ subjectSettings.txt _
 
