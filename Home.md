@@ -10,7 +10,7 @@ The code expects a certain file and folder structure and may fail if that is not
 
 ## Folders
 * Make one folder for each subject. Use the subject code as name. Example: XYZ
-* Within the subject folder, make folders for the ascii data, name them `subject code`_`type`. Example: XYZ_marker
+* Within the subject folder, make folders for the ascii data, name them `subject code`_`type`. Example: XYZ_markers, XYZ_devices, XYZ_labview
 
 ## Files
 File names contain relevant information separated by underscores. The order is 
@@ -18,12 +18,12 @@ File names contain relevant information separated by underscores. The order is
 2. subject ID, 
 3. trial type, 
 4. trial number, 
-5. data type, 
-e.g. 20160324_JXG_calibration_002_markerTrajectories.
+5. data type (optional), 
+e.g. 20160324_JXG_walking_002_labviewData.
 The date convention YYYYMMDD, but that is not assumed or enforced in the code. 
 The subject ID and trial types can be any textual strings.
 The trial number is a number string with at least three digits.
-The data type is a description of what kind of data the file holds, e.g. experimental condition.
+The data type is a description of what kind of data the file holds, e.g. markers, devices, labviewData.
 There are also summary files, containing data from many trials. These drop the trial type 
 and number, e.g. 20160518_HR_resultsMarker.mat.
 
