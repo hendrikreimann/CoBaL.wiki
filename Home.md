@@ -40,5 +40,6 @@ All scripts are called from the subject folder. Most functions will process all 
 6. findStepEvents
 7. findRelevantDataStretches
 8. stepEventGui
-9. analyzeData
-10. plotResults
+9. findEmgNormalization [optional]
+10. analyzeData
+11. plotResults
