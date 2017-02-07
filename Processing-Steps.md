@@ -25,6 +25,23 @@ Data is read from the 'raw' folder, outputs are stored in the 'processed' folder
 
 `findRelevantDataStretches`
 
-`analyzeData`
+`analyzeData` - Possible results include:
+*'lheel_x_pos'
+*'rheel_x_pos'
+*'step_length'
+*'step_width'
+*'step_time'
+*'cadence'
+*'velocity'
+*'trunk_angle_ap'     
+*'trunk_angle_ml'         
+*'copl_ap'
+*'copl_ml'
+*'copr_ap'
+*'copr_ml'
+*'cop_ap'
+*'cop_ml'
+*'larm_incl'
+
 
 `plotResults`
