@@ -19,3 +19,5 @@ Brief usage instructions:
 * `z` - move selected event backward in time (`shift-z` for larger step)
 * `c` - move selected event forward in time (`shift-c` for larger step)
 * `s` - center view on selected event
+* `r` - load previous trial
+* `t` - load next trial
