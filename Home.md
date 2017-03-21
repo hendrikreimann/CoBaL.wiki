@@ -32,14 +32,27 @@ All scripts are called from the subject folder. Most functions will process all 
 
 # Order of processing is
 
+## Import and pre-processing
 1. importAscii
 2. saveSubjectInfoToFile
 3. preprocessRawData
 4. createModel
-5. calculateKinematicTrajectories [optional]
-6. findStepEvents
-7. findRelevantDataStretches
-8. stepEventGui
-9. findEmgNormalization [optional]
-10. analyzeData
-11. plotResults
+
+## Determine and groom events
+1. findStepEvents
+2. findRelevantDataStretches
+3. stepEventGui
+
+## Kinematics and Dynamics
+This is optional and should only be run if the results are actually needed.
+1. calculateKinematicTrajectories (run before findStepEvents if analyzing arm and/or leg swing)
+2. optimizeKinematitTrajectories (run after stepEventGui)
+3. calculateDynamicMatrices
+4. inverseDynamics
+
+## EMG normalization
+findEmgNormalization [optional]
+
+## Analysis and visualization
+1. analyzeData
+2. plotResults
