@@ -46,7 +46,7 @@ All scripts are called from the subject folder. Most functions will process all 
 ## Kinematics and Dynamics
 This is optional and should only be run if the results are actually needed.
 1. calculateKinematicTrajectories (run before findStepEvents if analyzing arm and/or leg swing)
-2. optimizeKinematitTrajectories (run after stepEventGui)
+2. optimizeKinematicTrajectories (run after stepEventGui)
 3. calculateDynamicMatrices
 4. inverseDynamics
 
