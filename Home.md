@@ -49,6 +49,7 @@ This is optional and should only be run if the results are actually needed.
 2. optimizeKinematicTrajectories (run after stepEventGui)
 3. calculateDynamicMatrices
 4. inverseDynamics
+5. calculateGroundReactionWrenches
 
 ## EMG normalization
 findEmgNormalization [optional]
