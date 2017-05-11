@@ -1,8 +1,7 @@
 The following variables are available for analysis. To analyze, add the variable under variables_to_analyze in the studySettings.txt file.
 
-*lheel_x
-
-*rheel_x
+* lheel_x
+* rheel_x
 
 step_length
 
