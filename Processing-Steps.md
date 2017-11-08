@@ -25,23 +25,12 @@ Data is read from the 'raw' folder, outputs are stored in the 'processed' folder
 
 `findRelevantDataStretches`
 
-`analyzeData` - Possible results (specified in studySettings.txt) include:
-* 'lheel_x_pos'
-* 'rheel_x_pos'
-* 'step_length'
-* 'step_width'
-* 'step_time'
-* 'cadence'
-* 'velocity'
-* 'trunk_angle_ap'     
-* 'trunk_angle_ml'         
-* 'copl_ap'
-* 'copl_ml'
-* 'copr_ap'
-* 'copr_ml'
-* 'cop_ap'
-* 'cop_ml'
-* 'larm_incl'
+`processDataStretches` - was "analyzeData", extracts data for each relevant stretch and calculates some depending variables
 
+`processAnalysisVariables` - calculates responseData and analysisData
+
+`collectPopulationResults` - loads data from all subjects in the study and puts them together in one big pile
+
+`exportResults` - puts the data together in a .csv, to import in R or other statistical software
 
 `plotResults`
