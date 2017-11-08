@@ -25,7 +25,7 @@ Data is read from the 'raw' folder, outputs are stored in the 'processed' folder
 
 `findRelevantDataStretches`
 
-`processDataStretches` - was "analyzeData", extracts data for each relevant stretch and calculates some depending variables
+`processStretchVariables` - was "analyzeData", extracts data for each relevant stretch and calculates some depending variables
 
 `processAnalysisVariables` - calculates responseData and analysisData
 
