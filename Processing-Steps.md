@@ -31,8 +31,11 @@ Data is read from the 'raw' folder, outputs are stored in the 'processed' folder
 
 `processAnalysisVariables` - calculates responseData and analysisData
 
+`processGroupInformation` - reads group information for each subject and leg from settings file and adds it to results files
+
 `collectPopulationResults` - loads data from all subjects in the study and puts them together in one big pile
 
 `exportResults` - puts the data together in a .csv, to import in R or other statistical software
 
-`plotResults`
+`plotResults` - call from session or study folder
+
