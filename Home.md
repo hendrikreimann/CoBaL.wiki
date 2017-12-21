@@ -10,7 +10,7 @@ The code expects a certain file and folder structure and may fail if that is not
 
 ## Folders
 * Make one folder for each subject. Use the subject code as name. Example: XYZ
-* Within the subject folder, make folders for the ascii data, name them `subject code`_`type`. Example: XYZ_markers, XYZ_devices, XYZ_labview
+* Within the subject folder, make folders for the ascii data, name them by `type`. Example: qtm and labview. This is all that is necessary for UD CoBaL data.
 
 ## Files
 File names contain relevant information separated by underscores. The order is 
