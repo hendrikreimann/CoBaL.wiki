@@ -33,7 +33,7 @@ All scripts are called from the subject folder. Most functions will process all 
 # Order of processing is
 
 ## Import and pre-processing
-1. importAscii
+1. importAscii or importQTM (UD CoBaL)
 2. saveSubjectInfoToFile
 3. preprocessRawData
 4. createModel
