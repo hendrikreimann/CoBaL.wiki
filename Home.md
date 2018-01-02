@@ -55,5 +55,7 @@ This is optional and should only be run if the results are actually needed.
 findEmgNormalization [optional]
 
 ## Analysis and visualization
-1. analyzeData
-2. plotResults
+1. processStretchVariables
+2. processAnalysisVariables
+3. processGroupInformation
+4. plotResults
