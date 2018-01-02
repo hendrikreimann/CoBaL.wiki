@@ -44,7 +44,7 @@ All scripts are called from the subject folder. Most functions will process all 
 3. stepEventGui
 
 ## Kinematics and Dynamics
-This is optional and should only be run if the results are actually needed.
+This is optional and should only be run if the results are actually needed. Could also be run more effectively through Visual 3D.
 1. calculateKinematicTrajectories (run before findStepEvents if analyzing arm and/or leg swing)
 2. optimizeKinematicTrajectories (run after stepEventGui)
 3. calculateDynamicMatrices
