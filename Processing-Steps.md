@@ -27,6 +27,8 @@ Data is read from the 'raw' folder, outputs are stored in the 'processed' folder
 
 `processStretchVariables` - was "analyzeData", extracts data for each relevant stretch and calculates some depending variables
 
+`findEmgNormalization` - optional, finds the reference values to normalize EMG for this session
+
 `processStimulusResponse` - calculates the stimulus response as difference from the expected foot placement based on the state of the CoM at mid-stance
 
 `processAnalysisVariables` - calculates responseData and analysisData
