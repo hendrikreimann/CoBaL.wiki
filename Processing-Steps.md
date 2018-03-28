@@ -23,7 +23,7 @@ Data is read from the 'raw' folder, outputs are stored in the 'processed' folder
 
 `eventGui`
 
-`findStretchesToAnalyze` (was: `findRelevantDataStretches`)
+`determineStretchesToAnalyze` (was: `findRelevantDataStretches`)
 
 `processStretchVariables` - was "analyzeData", extracts data for each relevant stretch and calculates some depending variables
 
