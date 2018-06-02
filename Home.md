@@ -40,11 +40,11 @@ All scripts are called from the subject folder. Most functions will process all 
 
 ## Determine and groom events
 1. findStepEvents
-2. findRelevantDataStretches
-3. stepEventGui
+2. determineStretchesToAnalyze
+3. eventGui
 
 ## Kinematics and Dynamics
-This is optional and should only be run if the results are actually needed. Could also be run more time-effectively through Visual 3D.
+This is optional and should only be run if the results are actually needed. Could also be run more time-effectively through Visual 3D or OpenSim.
 1. calculateKinematicTrajectories (run before findStepEvents if analyzing arm and/or leg swing)
 2. optimizeKinematicTrajectories (run after stepEventGui)
 3. calculateDynamicMatrices
@@ -57,5 +57,4 @@ findEmgNormalization [optional]
 ## Analysis and visualization
 1. processStretchVariables
 2. processAnalysisVariables
-3. processGroupInformation
-4. plotResults
+3. plotResults
