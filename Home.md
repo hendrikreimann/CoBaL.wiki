@@ -9,8 +9,22 @@ certain order in which scripts should be called.
 The code expects a certain file and folder structure and may fail if that is not met.
 
 ## Folders
-* Make one folder for each subject. Use the subject code as name. Example: XYZ
-* Within the subject folder, make folders for the ascii data, name them by `type`. Example: qtm and labview. This is all that is necessary for UD CoBaL data.
+There are three levels of folders: study, subject and session folders. In one-off paradigms, the subject and session folders will be identical. In multi-session paradigms, there will be multiple session folders in one subject folder. An example folder structure is
+* Vision
+* * Subject001
+* * * Day1
+* * * Day2
+* * * Day3
+* * Subject002
+* * * Day1
+* * * Day2
+* * Subject002
+* * * Day1
+* * * Day2
+
+The rules are as follows:
+1. Make one folder for each subject. The name of the folder has to be identical to the subject code that you used in the naming convention (see below). In the example above, the subject folders are named "Subject00X". In the example below, your subject folder would be named "JXG".
+* Within the subject folder, make folders for the data that you will import. Name them by `type`. Possible types are: qtm, labview, marker, marker, devices. 
 
 ## Files
 File names contain relevant information separated by underscores. The order is 
