@@ -45,7 +45,9 @@ and number, e.g. 20160518_HR_resultsMarker.mat.
 
 ## Supplementary Files
 There are several different files with supplementary information. Some of them have to be provided by the user, others are generated during processing. In general, the user files are .csv or .txt. Getting started with a new project, you should find copies of these files from other projects and then make necessary changes. These files are
- * subjects.csv - 
+ * subjects.csv - table with some info per subject. One file per study, in the study folder. _This info is not used at the moment, but the file is still expected to be present during some of the processing steps. Make sure that each subject you want to process is listed with the correct subject code._
+ * studySettings.txt - settings for how to process the data. Lists things like filter cutoff frequencies, condition labels, variables to analyze, etc. One file per study, in the study folder.
+ * plotSettings.txt - ...
 
 # Processing
 All scripts are called from the subject folder. Most functions will process all available files by default. To process only specific files, you can pass name-value pairs to the function giving a list of the condition and/or trial numbers you want to process. Example `findRelevantDataStretches('condition', {'baseline', 'post'}, 'trials', {1:5, [1 3 4]})`
