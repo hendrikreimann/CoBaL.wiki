@@ -12,15 +12,15 @@ The code expects a certain file and folder structure and may fail if that is not
 There are three levels of folders: study, subject and session folders. In one-off paradigms, the subject and session folders will be identical. In multi-session paradigms, there will be multiple session folders in one subject folder. An example folder structure is
 * Vision
   * Subject001
-* * * Day1
-* * * Day2
-* * * Day3
-* * Subject002
-* * * Day1
-* * * Day2
-* * Subject002
-* * * Day1
-* * * Day2
+    * Day1
+    * Day2
+    * Day3
+  * Subject002
+    * Day1
+    * Day2
+  * Subject002
+    * Day1
+    * Day2
 
 The rules are as follows:
 1. Make one folder for each subject. The name of the folder has to be identical to the subject code that you used in the naming convention (see below). In the example above, the subject folders are named "Subject00X". In the example below, your subject folder would be named "JXG".
