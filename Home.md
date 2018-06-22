@@ -11,7 +11,7 @@ The code expects a certain file and folder structure and may fail if that is not
 ## Folders
 There are three levels of folders: study, subject and session folders. In one-off paradigms, the subject and session folders will be identical. In multi-session paradigms, there will be multiple session folders in one subject folder. An example folder structure is
 * Vision
-* * Subject001
+  * Subject001
 * * * Day1
 * * * Day2
 * * * Day3
