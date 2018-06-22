@@ -47,18 +47,20 @@ and number, e.g. 20160518_HR_resultsMarker.mat.
 There are several different files with supplementary information. Some of them have to be provided by the user, others are generated during processing. In general, the user files are .csv or .txt. Getting started with a new project, you should find copies of these files from other projects and then make necessary changes. These files are
  * subjects.csv - table with some info per subject. One file per study, in the study folder. _This info is not used at the moment, but the file is still expected to be present during some of the processing steps. Make sure that each subject you want to process is listed with the correct subject code._
  * studySettings.txt - settings for how to process the data. Lists things like filter cutoff frequencies, condition labels, variables to analyze, etc. One file per study, in the study folder.
- * plotSettings.txt - ...
+ * plotSettings.txt - settings for how to plot the data, used in plotResults(). One file per study, in the study folder.
+ * eventGuiSettings.txt - settings for the event gui. One file per study, in the study folder.
+ * subjectSettings.txt - settings that are potentially different for each session. One file per session, in the session folder.
 
 # Processing
-All scripts are called from the subject folder. Most functions will process all available files by default. To process only specific files, you can pass name-value pairs to the function giving a list of the condition and/or trial numbers you want to process. Example `findRelevantDataStretches('condition', {'baseline', 'post'}, 'trials', {1:5, [1 3 4]})`
+All scripts are called from the session folder (with few exceptions). Most functions will process all available files by default. To process only specific files, you can pass name-value pairs to the function giving a list of the condition and/or trial numbers you want to process. Example `findStepEvents('condition', {'baseline', 'post'}, 'trials', {1:5, [1 3 4]})`
 
 # Order of processing is
 
 ## Import and pre-processing
-1. importAscii or importQTM (UD CoBaL)
+1. importQTM
 2. saveSubjectInfoToFile
 3. preprocessRawData
-4. createModel
+4. createModel (optional)
 
 ## Determine and groom events
 1. findStepEvents
@@ -66,7 +68,7 @@ All scripts are called from the subject folder. Most functions will process all 
 3. eventGui
 
 ## Kinematics and Dynamics
-This is optional and should only be run if the results are actually needed. Could also be run more time-effectively through Visual 3D or OpenSim.
+This is optional and should only be run if the results are actually needed. We are currently in the process of moving these steps to OpenSim.
 1. calculateKinematicTrajectories (run before findStepEvents if analyzing arm and/or leg swing)
 2. optimizeKinematicTrajectories (run after stepEventGui)
 3. calculateDynamicMatrices
@@ -74,9 +76,14 @@ This is optional and should only be run if the results are actually needed. Coul
 5. calculateGroundReactionWrenches
 
 ## EMG normalization
-findEmgNormalization [optional]
+findEmgNormalization (optional)
 
 ## Analysis and visualization
 1. processStretchVariables
 2. processAnalysisVariables
 3. plotResults
+
+## Data export
+These are run from the study folder.
+1. collectPopulationResults
+2. exportResults
