@@ -87,3 +87,7 @@ findEmgNormalization (optional)
 These are run from the study folder.
 1. collectPopulationResults
 2. exportResults
+
+## Currently not working, but should be fixed
+calculateCohortStatistics
+
