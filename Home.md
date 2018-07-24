@@ -67,13 +67,8 @@ All scripts are called from the session folder (with few exceptions). Most funct
 2. determineStretchesToAnalyze
 3. eventGui
 
-## Kinematics and Dynamics
-This is optional and should only be run if the results are actually needed. We are currently in the process of moving these steps to OpenSim.
-1. calculateKinematicTrajectories (run before findStepEvents if analyzing arm and/or leg swing)
-2. optimizeKinematicTrajectories (run after stepEventGui)
-3. calculateDynamicMatrices
-4. inverseDynamics
-5. calculateGroundReactionWrenches
+## Inverse Kinematics
+See [Inverse-Kinematics-using-OpenSim](https://github.com/hendrikreimann/CoBaL/wiki/Inverse-Kinematics-using-OpenSim). This step is optional.
 
 ## EMG normalization
 findEmgNormalization (optional)
@@ -90,4 +85,3 @@ These are run from the study folder.
 
 ## Currently not working, but should be fixed
 calculateCohortStatistics
-
