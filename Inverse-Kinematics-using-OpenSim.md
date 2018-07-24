@@ -7,3 +7,5 @@ After importing and pre-processing the data,
    * In the Scale Model-tool, load the subject-specific file [session folder]/opensim/[date]_[subjectID]_setupScale.xml
    * Run the Scaler and verify visually that everything looks ok
    * Save the model as <session folder>/opensim/[date]_[subjectID].osim
+3. In Matlab, run processInverseKinematicsInOpensim.m -- **this will take hours or even days**, depending on your machine's CPU. Results are saved in .mot format in opensim/inverseKinematics
+4. Run importFromOpensim.m to get the data back into Matlab format. Data will be saved in processed/..._inverseKinematics.mat
