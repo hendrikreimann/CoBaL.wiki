@@ -4,6 +4,6 @@ After importing and pre-processing the data,
 1. In Matlab, run exportToOpensim.m -- this generates a folder names "opensim" and several sub-folders in the session folder, saves the marker and forceplate data in OpenSim format (.trc and .mot), and creates a setup file for the subject-specific model.
 2. Create the subject-specific model
    * Open the base model in the OpenSim GUI, located in <CoBaL>/resources/opensim/CoBaLWalker50.osim
-   * In the Scale Model-tool, load the subject-specific file <session folder>/opensim/<date>_<subjectID>_setupScale.xml
+   * In the Scale Model-tool, load the subject-specific file [session folder]/opensim/<date>_<subjectID>_setupScale.xml
    * Run the Scaler and verify visually that everything looks ok
-   * Save the model as <session folder>/opensim/<date>_<subjectID>.osim
+   * Save the model as <session folder>/opensim/[date]_[subjectID].osim
