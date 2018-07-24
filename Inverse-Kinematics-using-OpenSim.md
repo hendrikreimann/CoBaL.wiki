@@ -3,4 +3,4 @@ To process the inverse kinematics, i.e. the angles describing angular motions of
 After importing and pre-processing the data,
 1. In Matlab, run exportToOpensim.m -- this generates a folder names "opensim" and several sub-folders in the session folder and saves the marker and forceplate data in OpenSim format (.trc and .mot).
 2. Create the subject-specific model
-* * Open the base model in the OpenSim GUI, located in <CoBaL>/resources/opensim/CoBaLWalker50.osim
+   * Open the base model in the OpenSim GUI, located in <CoBaL>/resources/opensim/CoBaLWalker50.osim
