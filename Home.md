@@ -70,14 +70,12 @@ All scripts are called from the session folder (with few exceptions). Most funct
 ## Inverse Kinematics
 See [Inverse-Kinematics-using-OpenSim](https://github.com/hendrikreimann/CoBaL/wiki/Inverse-Kinematics-using-OpenSim). This step is optional.
 
-## EMG normalization
-findEmgNormalization (optional)
-
 ## Analysis and visualization
-1. processStretchVariables
-2. processAnalysisVariables
-3. processStimulusResponse (optional, requires inverse kinematics)
-4. plotResults
+1. processEmgNormalization (optional)
+2. processStretchVariables
+3. processAnalysisVariables
+4. processStimulusResponse (optional, requires inverse kinematics)
+5. plotResults
 
 ## Data export
 These are run from the study folder.
