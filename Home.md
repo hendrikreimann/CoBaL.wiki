@@ -76,7 +76,8 @@ findEmgNormalization (optional)
 ## Analysis and visualization
 1. processStretchVariables
 2. processAnalysisVariables
-3. plotResults
+3. processStimulusResponse (optional, requires inverse kinematics)
+4. plotResults
 
 ## Data export
 These are run from the study folder.
