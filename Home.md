@@ -60,7 +60,6 @@ All scripts are called from the session folder (with few exceptions). Most funct
 1. importQTM
 2. saveSubjectInfoToFile
 3. preprocessRawData
-4. createModel (optional)
 
 ## Determine and groom events
 1. findStepEvents
