@@ -1,3 +1,5 @@
+# deprecated
+
 `importAscii`
     scans for any .csv or .tsv and attempts to import the contained data. Will store different 
     data types in different files, e.g. marker, forcplate, emg, labview. Output is stored in folders 'raw' and 'processed'.
