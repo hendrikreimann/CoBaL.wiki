@@ -30,18 +30,20 @@ The rules are as follows:
 File names contain relevant information separated by underscores. This structure is expected by the code and used to determine the contents of each file and internal tracking of the data flow during processing. You have to adhere to this format during your data collection in QTM by manually typing the name. QTM will automatically add the trial number. (make sure to include the last underscore before the trial number manually).
 
 The convention is 
-1. date,
+1. date (YYYYMMDD),
 2. subject ID, 
 3. trial type, 
 4. trial number, 
 5. data type (optional), 
-e.g. 20160324_JXG_walking_002_labviewData.
+e.g. 20160324_JXG_walking_002_labviewData.csv.
 The date convention YYYYMMDD, but that is not assumed or enforced in the code. 
 The subject ID and trial types can be any textual strings.
 The trial number is a number string with at least three digits.
 The data type is a description of what kind of data the file holds, e.g. markers, devices, labviewData.
 There are also summary files, containing data from many trials. These drop the trial type 
 and number, e.g. 20160518_HR_resultsMarker.mat.
+
+These pieces of information are specified in subjectSettings.txt. Files that don't adhere to this naming convention won't be found by the code.
 
 ## Supplementary Files
 There are several different files with supplementary information. Some of them have to be provided by the user, others are generated during processing. In general, the user files are .csv or .txt. Getting started with a new project, you should find copies of these files from other projects and then make necessary changes. These files are
