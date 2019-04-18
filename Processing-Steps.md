@@ -1,29 +1,27 @@
-# Order of processing is
-
-## Import and pre-processing
+# Import and pre-processing
 1. importQTM
 2. saveSubjectInfoToFile
 3. preprocessRawData
 
-## Determine and groom events
+# Determine and groom events
 1. findStepEvents
 2. determineStretchesToAnalyze
 3. eventGui
 
-## Inverse Kinematics
+# Inverse Kinematics
 See [Inverse-Kinematics-using-OpenSim](https://github.com/hendrikreimann/CoBaL/wiki/Inverse-Kinematics-using-OpenSim). This step is optional.
 
-## Analysis and visualization
+# Analysis and visualization
 1. processEmgNormalization (optional)
 2. processStretchVariables
 3. processAnalysisVariables
 4. processStimulusResponse (optional, requires inverse kinematics)
 5. plotResults
 
-## Data export
+# Data export
 These are run from the study folder.
 1. collectPopulationResults
 2. exportResults
 
-## Currently not working, but should be fixed
+# Currently not working, but should be fixed
 calculateCohortStatistics
