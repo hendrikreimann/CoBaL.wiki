@@ -54,32 +54,4 @@ There are several different files with supplementary information. Some of them h
 # Processing
 All scripts are called from the session folder (with few exceptions). Most functions will process all available files by default. To process only specific files, you can pass name-value pairs to the function giving a list of the condition and/or trial numbers you want to process. Example `findStepEvents('condition', {'baseline', 'post'}, 'trials', {1:5, [1 3 4]})`
 
-# Order of processing is
-
-## Import and pre-processing
-1. importQTM
-2. saveSubjectInfoToFile
-3. preprocessRawData
-
-## Determine and groom events
-1. findStepEvents
-2. determineStretchesToAnalyze
-3. eventGui
-
-## Inverse Kinematics
-See [Inverse-Kinematics-using-OpenSim](https://github.com/hendrikreimann/CoBaL/wiki/Inverse-Kinematics-using-OpenSim). This step is optional.
-
-## Analysis and visualization
-1. processEmgNormalization (optional)
-2. processStretchVariables
-3. processAnalysisVariables
-4. processStimulusResponse (optional, requires inverse kinematics)
-5. plotResults
-
-## Data export
-These are run from the study folder.
-1. collectPopulationResults
-2. exportResults
-
-## Currently not working, but should be fixed
-calculateCohortStatistics
+See [Processing Steps](https://github.com/hendrikreimann/CoBaL/wiki/Processing-Steps) for details on how to process.
