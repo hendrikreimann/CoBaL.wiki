@@ -6,6 +6,6 @@ SyncronizationMode: 'events', 'table', 'encoded' - decide how to synchronize bet
 labview: true/false - toggle labview import on or off (default on)
 qtm: true/false - toggle QTM import on or off (default on)
 
-The code will go into the labview and qtm folders and attempt to import all files of the appropriate type found there. 
+The code will go into the labview and qtm folders and attempt to import all files of the appropriate type found there. First it will parse the protocol.csv file in the labview folder and save the information to protocolInfo.mat. 
 
 ...
