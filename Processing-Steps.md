@@ -14,9 +14,10 @@ See [Inverse-Kinematics-using-OpenSim](https://github.com/hendrikreimann/CoBaL/w
 # Analysis and visualization
 1. processEmgNormalization (optional)
 2. processStretchVariables
-3. processAnalysisVariables
+3. processResponseVariables
 4. processStimulusResponse (optional, requires inverse kinematics)
-5. plotResults
+5. processAnalysisVariables
+6. plotResults
 
 # Data export
 These are run from the study folder.
