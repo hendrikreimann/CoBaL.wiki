@@ -22,7 +22,8 @@ See [Inverse-Kinematics-using-OpenSim](https://github.com/hendrikreimann/CoBaL/w
 # Data export
 These are run from the study folder.
 1. collectPopulationResults
-2. exportResults
+2. exportResultsDiscrete
+[deprecated] exportResults
 
 # Currently not working, but should be fixed
 calculateCohortStatistics
