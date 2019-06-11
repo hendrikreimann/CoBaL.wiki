@@ -37,7 +37,8 @@ The convention is
 5. data type (optional), 
 e.g. 20160324_JXG_walking_002_labviewData.csv.
 The date convention YYYYMMDD, but that is not assumed or enforced in the code. 
-The subject ID and trial types can be any textual strings.
+The subject ID and trial types can be any string, with no limit on length. 
+The only restriction is that no underscores can be part of the subject ID and trial type, since these are used as delimiters between the strings.
 The trial number is a number string with at least three digits.
 The data type is a description of what kind of data the file holds, e.g. markers, devices, labviewData.
 There are also summary files, containing data from many trials. These drop the trial type 
