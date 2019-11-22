@@ -1,7 +1,9 @@
 # Import and pre-processing
-1. [importQTM](https://github.com/hendrikreimann/CoBaL/wiki/importQTM)
-2. saveSubjectInfoToFile
-3. preprocessRawData
+1. importProtocolData
+2. importLabviewData
+3. [importQTM](https://github.com/hendrikreimann/CoBaL/wiki/importQTM)
+4. saveSubjectInfoToFile
+5. preprocessRawData
 
 # Determine and groom events
 1. findStepEvents
