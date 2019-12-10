@@ -1,9 +1,13 @@
-# Import and pre-processing
+# Import data
 1. importProtocolData
 2. importLabviewData
 3. [importQTM](https://github.com/hendrikreimann/CoBaL/wiki/importQTM)
 4. saveSubjectInfoToFile
-5. preprocessRawData
+
+# Preprocess
+1. preprocessEmgData
+2. preprocessForceplateData
+3. preprocessMarkerData
 
 # Determine and groom events
 1. findStepEvents
