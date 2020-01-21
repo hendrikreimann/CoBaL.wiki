@@ -9,13 +9,13 @@
 2. preprocessForceplateData
 3. preprocessMarkerData
 
+# Inverse Kinematics
+See [Inverse-Kinematics-using-OpenSim](https://github.com/hendrikreimann/CoBaL/wiki/Inverse-Kinematics-using-OpenSim). This step is optional.
+
 # Determine and groom events
 1. findStepEvents
 2. determineStretchesToAnalyze
 3. eventGui
-
-# Inverse Kinematics
-See [Inverse-Kinematics-using-OpenSim](https://github.com/hendrikreimann/CoBaL/wiki/Inverse-Kinematics-using-OpenSim). This step is optional.
 
 # Analysis and visualization
 1. processEmgNormalization (optional)
