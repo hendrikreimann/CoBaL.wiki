@@ -15,6 +15,9 @@ A trial is a period of data, usually determined by the labview protocol. At this
 ## Inverse Kinematics
 See [Inverse-Kinematics-using-OpenSim](https://github.com/hendrikreimann/CoBaL/wiki/Inverse-Kinematics-using-OpenSim). This step is optional.
 
+## Self Pacing
+Optional: extractSelfPacingData
+
 # 2. Extract and process data based on relevant events
 At this stage, we start extracting the data that is actually relevant for the analysis, and discard irrelevant data, e.g. during wash-out periods. From this point on, (almost) all results are stored in the analysis folder. 
 
