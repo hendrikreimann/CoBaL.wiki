@@ -1,3 +1,7 @@
+## How can I remove problematic data stretches from the analysis?
+
+
+***
 
 ## How can I remove problematic data stretches from the analysis?
 1. Turn on `show_individual_trajectory_data: 1` flag in plotSettings.txt and run `plotResults`
