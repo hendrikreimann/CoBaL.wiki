@@ -1,9 +1,10 @@
-## How can I remove problematic data stretches from the analysis?
 
+[[How can I remove problematic data stretches from the analysis?|#anchor-popanchor]]
 
 ***
 
-## How can I remove problematic data stretches from the analysis?
+## [How can I remove problematic data stretches from the analysis?](#anchor-popanchor)
+
 1. Turn on `show_individual_trajectory_data: 1` flag in plotSettings.txt and run `plotResults`
 2. Find the one (or few) individual data stretches that cause these spikes in the mean and set a data tooltip on each one. The data tooltip provides info about where that stretch of data is coming from, i.e. the trial number, start time and end time of the stretch. Note these down
 3. Use the `eventGui` to look at the problematic trial(s) and mark the problems
