@@ -11,11 +11,12 @@ A trial is a period of data, usually determined by the labview protocol. At this
 1. preprocessEmgData
 2. preprocessForceplateData
 3. preprocessMarkerData
+4. calculateTimeDerivatives
 
 ## Inverse Kinematics
 See [Inverse-Kinematics-using-OpenSim](https://github.com/hendrikreimann/CoBaL/wiki/Inverse-Kinematics-using-OpenSim). This step is optional.
 
-## Self Pacing
+## Self Pacing Analysis
 Optional: extractSelfPacingData
 
 # 2. Extract and process data based on relevant events
@@ -31,8 +32,7 @@ Here we determine events that are relevant for the analysis, like heel-strikes, 
 Here we start extracting data based on the events determined during the last block. The EMG normalization still works on trials and stores data in individual files for each trial in the processed folder. All other steps store data in the analysis/...results.mat file. This file is created by processStretchVariables and edited by the subsequent steps. Which scripts are needed at this stage depends on the paradigm.
 1. processEmgNormalization (optional)
 2. processStretchVariables
-3. processResponseVariables
-4. processStimulusResponse (optional, requires inverse kinematics)
+4. processStimulusResponse (optional, requires inverse kinematics and a stimulus-response paradigm)
 5. processAnalysisVariables
 6. plotResults
 
