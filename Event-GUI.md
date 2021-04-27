@@ -52,7 +52,7 @@ A settings file consists of three parts.
 * A block of tables specifying the layout settings for each data figure
 * A block of tables specifying the variables and events to be shown in each data figure
 
-An example settings file can be found in ...
+Example settings file can be found in CoBaL/resources/examples.
 
 The **master table** `figures` has one row for each figure, and two columns, `info` and `data`. For each row, the info column holds the name of the layout info table for each figure and the data column holds the name of the data table for one figure. The names refer to tables in the settings file.
 
