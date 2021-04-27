@@ -38,3 +38,10 @@ Keyboard controls only work when the focus is on either a data figure, or the co
   - `Find Stretches` calls determineStretchesToAnalyze for the currently selected trial.
   - `Auto-Find Stretches` - when this is toggled, adding or deleting an event will automatically update the stretches to analyze by calling determineStretchesToAnalyze.
 
+* Files: provides information about the currently loaded file type and trial number
+  - `Next Trial` will load the next trial of the current type, or switch to the next type if the current trial is the last one of the current type.
+  - `Previous Trial` will load the previous trial of the current type, or switch to the previous type if the current trial is the first one of the current type.
+  - `Quit` will close all figures in the eventGui.
+
+* Selection: displays the time stamp of the currently selected event
+  - `update` will update set time stamp of the currently selected event to the value in the box.
