@@ -10,6 +10,7 @@ Use `eventGui` to visually check automatically detected events, and manually cor
   - To start at a particular trial, specify the trial type and/or trial number as a name-value pair when starting the GUI from the MATLAB command line, e.g. `eventGui('type', 'stimulus', 'trial', 15)`.
 
 ## Keyboard controls
+Keyboard controls only work when the focus is on either a data figure, or the control figure, but not any sub-element of the control figure.
 * `W` - zoom in
 * `X` - zoom out
 * `q` - move view backward in time
