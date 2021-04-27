@@ -47,5 +47,23 @@ Keyboard controls only work when the focus is on either a data figure, or the co
   - `update` will update set time stamp of the currently selected event to the value in the box.
 
 ## Settings Files
+A settings file consists of three parts.
+* A master table `figures` with one line for each figure that will be shown in the GUI, besides the control figure
+* A block of tables specifying the layout settings for each data figure
+* A block of tables specifying the variables and events to be shown in each data figure
 
+An example settings file can be found in ...
+
+The **master table** `figures` has one row for each figure, and two columns, `info` and `data`. For each row, the info column holds the name of the layout info table for each figure and the data column holds the name of the data table for one figure. The names refer to tables in the settings file.
+
+A layout info table specifies the title, origin and extensions of the figure on the part of the screen not taken up by the controller figure, in normalized units. The first entry in each row is the name of the property being set in this row, the second entry is the value, e.g. `title, right foot marker heel`, `origin_horizontal, 0`.
+
+A figure data table has one row for each variable or event in the figure. 
+* The first entry specifies whether this is a `data` or an `event` row. 
+* The second entry in the line specifies what to show
+  - If you want to plot one component of a composite variable, e.g. the x-direction of the LASI marker, you need to enter the name of the composite variable and the column label for the component you want to show, separated by a colon, e.g. `marker:LASI_x`. 
+  - If you want to plot an elementary variable, e.g. the speed of the left treadmill belt, you need to enter the keyword `elementary` and the name of the variable, separated by a colon, e.g. `elementary:belt_speed_left_trajectory`. 
+  - The variable names need to match the info in the column 1 of the `availableVariables` array ...availableVariables.mat file for each trial, stored in the analysis folder. 
+  - The name of the column needs to match the entry in the label data associated with this variable, stored along with the variable data in the data file. 
+  - Column 6 of `availableVariables` gives the name of the data file, and column 4 gives the variable in that data file holding the labels, preceded by an underscore. For elementary variables, this entry in column 4 is the label itself, not preceded by an underscore.
 
