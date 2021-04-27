@@ -1,3 +1,5 @@
+[This is outdated]
+
 The following variables are available for analysis. To analyze, add the variable under variables_to_analyze in the studySettings.txt file.
 * lheel_x
 * rheel_x
