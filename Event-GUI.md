@@ -2,7 +2,7 @@ Use `eventGui` to visually check automatically detected events, and manually cor
 
 * The eventGui consists of one control figure and a variable number of data figures. 
 * The setup of the data figures is determined in a settings file.
-  - The settings file `eventGuiSettings.txt` will be loaded by default. 
+  - The [settings file](#settings-files) `eventGuiSettings.txt` will be loaded by default. 
   - To use a different settings file, pass the filename with path as a name-value pair when calling eventGui from the MATLAB command line, e.g. `eventGui('settings', '../mySettingsFile.txt').
 * Interaction is partially via [buttons](#button-controls) in the control figure and partially via [keyboard](#keyboard-controls). 
 * The next/last trial commands will cycle through trials and trial types in default order. 
@@ -45,3 +45,7 @@ Keyboard controls only work when the focus is on either a data figure, or the co
 
 * Selection: displays the time stamp of the currently selected event
   - `update` will update set time stamp of the currently selected event to the value in the box.
+
+## Settings Files
+
+
