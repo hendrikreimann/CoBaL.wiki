@@ -22,13 +22,13 @@ Optional: extractSelfPacingData
 # 2. Extract and process data based on relevant events
 At this stage, we start extracting the data that is actually relevant for the analysis, and discard irrelevant data, e.g. during wash-out periods. From this point on, (almost) all results are stored in the analysis folder. 
 
-# Determine and groom events
+## Determine and groom events
 Here we determine events that are relevant for the analysis, like heel-strikes, push-offs and stimulus triggers, and use this information to mark the stretches that we will extract and analyze. Information is still stored in a single file for each trial, located in the analysis folder.
 1. findStepEvents
 2. determineStretchesToAnalyze
 3. eventGui
 
-# Analysis and visualization
+## Analysis and visualization
 Here we start extracting data based on the events determined during the last block. The EMG normalization still works on trials and stores data in individual files for each trial in the processed folder. All other steps store data in the analysis/...results.mat file. This file is created by processStretchVariables and edited by the subsequent steps. Which scripts are needed at this stage depends on the paradigm.
 1. processEmgNormalization (optional)
 2. processStretchVariables
@@ -36,7 +36,7 @@ Here we start extracting data based on the events determined during the last blo
 5. processAnalysisVariables
 6. plotResults
 
-# Data export
+## Data export
 These are run from the study folder.
 1. collectPopulationResults
 2. exportResultsDiscrete
