@@ -1,9 +1,11 @@
 # Frequently Asked Questions
 [How can I remove problematic data stretches from the analysis?](#how-can-i-remove-problematic-data-stretches-from-the-analysis)
 
+[How can I show another variable in the eventGui?](#how-can-i-show-another-variable-in-the-event-gui)
+
 ***
 
-## How can I remove problematic data stretches from the analysis?
+### How can I remove problematic data stretches from the analysis?
 
 1. Turn on `show_individual_trajectory_data: 1` flag in plotSettings.txt and run `plotResults`
 2. Find the one (or few) individual data stretches that cause these spikes in the mean and set a data tooltip on each one. The data tooltip provides info about where that stretch of data is coming from, i.e. the trial number, start time and end time of the stretch. Note these down
@@ -18,3 +20,8 @@
 * Repeat this until all the bad parts are excluded from the analysis
 4. Re-run the analysis, starting with `processStretchVariables`
 *** 
+
+### How can I show another variable in the eventGui?
+Open the eventGui.txt settings file, or make a separate settings file with a different name, e.g. eventGui_tmp.txt. The settings file has a master table `figures`, with each line specifying where to find the information for one data figure that will show up in the eventGui. The first entry names the table holding figure information like position on screen and title, the second entry names the table holding data information. Go to the data information for one of the figures in your settings file.
+
+Figure data tables have two types of entries, trajectory data and events, specified by the first entry in the line, either `data` or `event`. The second entry in the line specifies what to show. For trajectory data, you will enter the name of the variable here. If you want to plot one component of a composite variable, e.g. the x-direction of the LASI marker, you need to enter the name of the composite variable and the column label for the component you want to show, separated by a colon, e.g. `marker:LASI_x`. If you want to plot an elementary variable, e.g. the speed of the left treadmill belt, you need to enter the keyword `elementary` and the name of the variable, separated by a colon, e.g. `elementary:belt_speed_left_trajectory`. The variable names need to match the info in the column 1 of the `availableVariables` array ...availableVariables.mat file for each trial, stored in the analysis folder. The name of the column needs to match the entry in the label data associated with this variable, stored along with the variable data in the data file. Column 6 of `availableVariables` gives the name of the data file, and column 4 gives the variable in that data file holding the labels, preceded by an underscore. For elementary variables, this entry in column 4 is the label itself, not preceded by an underscore.
