@@ -11,8 +11,8 @@ Use `eventGui` to visually check automatically detected events, and manually cor
 
 ## Keyboard controls
 Keyboard controls only work when the focus is on either a data figure, or the control figure, but not any sub-element of the control figure.
-* `W` - zoom in
-* `X` - zoom out
+* `w` - zoom in
+* `x` - zoom out
 * `q` - move view backward in time
 * `e` - move view forward in time
 * `a` - select last event
