@@ -4,7 +4,7 @@ Use `eventGui` to visually check automatically detected events, and manually cor
 * The setup of the data figures is determined in a settings file.
   - The settings file `eventGuiSettings.txt` will be loaded by default. 
   - To use a different settings file, pass the filename with path as a name-value pair when calling eventGui from the MATLAB command line, e.g. `eventGui('settings', '../mySettingsFile.txt').
-* Interaction is partially via buttons in the control figure and partially via [keyboard](#keyboard). 
+* Interaction is partially via [buttons](#button-controls) in the control figure and partially via [keyboard](#keyboard-controls). 
 * The next/last trial commands will cycle through trials and trial types in default order. 
   - Calibration trials are excluded
   - To start at a particular trial, specify the trial type and/or trial number as a name-value pair when starting the GUI from the MATLAB command line, e.g. `eventGui('type', 'stimulus', 'trial', 15)`.
@@ -22,3 +22,5 @@ Keyboard controls only work when the focus is on either a data figure, or the co
 * `s` - center view on selected event
 * `r` - load previous trial
 * `t` - load next trial
+
+## Button controls
