@@ -36,6 +36,5 @@ Keyboard controls only work when the focus is on either a data figure, or the co
   - `Add \<event\>' - when pressing any of these buttons, the cursor will turn into a cross-hair. Click anywhere on the axes in a data figure with the cross-hair to add an event of the selected type. The timestamp of the event will correspond to the time of the point closest to the mouse click on any data curve.
   - `Add Ignore Marker` - when pressing this button, the cursor will turn into a cross-hair. Click anywhere on the axes in a data figure with the cross-hair to add an ignore marker. Ignore markers are visualized as red circles. Any stretch containing an ignore marker will be excluded from further analysis. TODO: ignore markers are currently not showing up at all.
   - `Find Stretches` calls determineStretchesToAnalyze for the currently selected trial.
-  - `Save Stretches` 
-  - `Auto-Save Stretches`
+  - `Auto-Find Stretches` - when this is toggled, adding or deleting an event will automatically update the stretches to analyze by calling determineStretchesToAnalyze.
 
