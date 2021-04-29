@@ -62,7 +62,7 @@ A figure data table has one row for each variable or event in the figure.
 * The first entry specifies whether this is a `data` or an `event` row. 
 * The second entry in the line specifies what to show
   - If you want to plot one component of a composite variable, e.g. the x-direction of the LASI marker, you need to enter the name of the composite variable and the column label for the component you want to show, separated by a colon, e.g. `marker:LASI_x`. 
-  - If you want to plot an elementary variable, e.g. the speed of the left treadmill belt, you need to enter the keyword `elementary` and the name of the variable, separated by a colon, e.g. `elementary:belt_speed_left_trajectory`. 
+  - If you want to plot an elementary variable, just enter the name of the variable, e.g. `belt_speed_left_trajectory` for the speed of the left treadmill belt.
   - The variable names need to match the info in the column 1 of the `availableVariables` array ...availableVariables.mat file for each trial, stored in the analysis folder. 
   - The name of the column needs to match the entry in the label data associated with this variable, stored along with the variable data in the data file. 
   - Column 6 of `availableVariables` gives the name of the data file, and column 4 gives the variable in that data file holding the labels, preceded by an underscore. For elementary variables, this entry in column 4 is the label itself, not preceded by an underscore.
