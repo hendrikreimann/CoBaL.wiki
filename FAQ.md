@@ -58,34 +58,53 @@ This applies to variables that can be calculated from the existing data, e.g. th
 To add a new variable `my_new_variable`, you need to do the following things in WalkingDataCustodian
 
 1. Provide information about what data you need to calculate `my_new_variable`. 
-* Go to the `determineVariables` method of `WalkingDataCustodian`
-* Add a new conditional statement `if strcmp(this_variable_name, 'my_new_variable') ... end`
-* In this conditional statement, add all basic variables you need
-  - use the `addBasicVariable` method of the `WalkingDataCustodian` object
-  - the object is accessible via the `this` handle
-  - any basic variable must be load-able via the `loadData` function
-* Add any other stretch variables that you might need to calculate `my_new_variable`
-  - e.g., to calculate the margin of stability, we need the extrapolated center of mass
-* Add `my_new_variable` as a stretch variable
-  - use the `addStretchVariable` method of the `WalkingDataCustodian` object
-  - this lets the WalkingDataCustodian prepare containers that are currently empty, but will be filled with the stretch data later
-* The order matters here, make sure to add variables in order of dependency
+  * Go to the `determineVariables` method of `WalkingDataCustodian`
+  * Add a new conditional statement `if strcmp(this_variable_name, 'my_new_variable') ... end`
+  * In this conditional statement, add all basic variables you need
+    - use the `addBasicVariable` method of the `WalkingDataCustodian` object
+    - the object is accessible via the `this` handle
+    - any basic variable must be load-able via the `loadData` function
+  * Add any other stretch variables that you might need to calculate `my_new_variable`
+    - e.g., to calculate the margin of stability, we need the extrapolated center of mass
+  * Add `my_new_variable` as a stretch variable
+    - use the `addStretchVariable` method of the `WalkingDataCustodian` object
+    - this lets the WalkingDataCustodian prepare containers that are currently empty, but will be filled with the stretch data later
+  * The order matters here, make sure to add variables in order of dependency
 
 2. Implement the calculation of your new variable
-* Go to the `calculateStretchVariables` method of `WalkingDataCustodian`
-* Within the two loops that iterate over the stretches and variables, there is a block of conditional statements for specific variables. Add a new conditional statement `if strcmp(this_variable_name, 'my_new_variable') ... end`
-* In this conditional statement, implement the calculation of `my_new_variable` for the current stretch
-  - here you can access the basic variable data for that stretch using the `getTimeNormalizedData` method, 
-  - e.g. `LANK_y = this.getTimeNormalizedData('marker:LANK_y', this_stretch_times);` will cut out the stretch of data in the "LANK_y" column of `marker_trajectories` specified by `this_stretch_times` and assign it to the variable `LANK_y`
-  - the stretch data will generally either be time-normalized trajectories
-    - e.g. 801 data points in a stretch of data
-    - with 8 bands of 101 data points per band
-    - adjacent bands share the data point at the border
-  - or the stretch data will be discrete, i.e. a single number describing a gait parameter across a band
-    - e.g. 8 data points in a stretch of data
-    - with 8 bands of a 1 data point per band
-  - Assign the result of the calculation to the variable `stretch_data` at the end of the conditional statement
-  - The `WalkingDataCustodian` will then store the newly calculated stretch of `my_new_variable` in the appropriate location.
+  * Go to the `calculateStretchVariables` method of `WalkingDataCustodian`
+  * Within the two loops that iterate over the stretches and variables, there is a block of conditional statements for specific variables. 
+  * Add a new conditional statement `if strcmp(this_variable_name, 'my_new_variable') ... end`
+  * In this conditional statement, implement the calculation of `my_new_variable` for the current stretch
+    - here you can access the basic variable data for that stretch using the `getTimeNormalizedData` method, 
+    - e.g. `LANK_y = this.getTimeNormalizedData('marker:LANK_y', this_stretch_times);` will cut out the stretch of data in the "LANK_y" column of `marker_trajectories` specified by `this_stretch_times` and assign it to the variable `LANK_y`
+    - the stretch data will generally either be time-normalized trajectories
+      - e.g. 801 data points in a stretch of data
+      - with 8 bands of 101 data points per band
+      - adjacent bands share the data point at the border
+    - or the stretch data will be discrete, i.e. a single number describing a gait parameter across a band
+      - e.g. 8 data points in a stretch of data
+      - with 8 bands of a 1 data point per band
+    - Assign the result of the calculation to the variable `stretch_data` at the end of the conditional statement
+    - The `WalkingDataCustodian` will then store the newly calculated stretch of `my_new_variable` in the appropriate location.
 
 3. Add directions for your new variable
+  Each variable comes with associated direction information
+  * the direction information is a 2 x 1 cell array 
+  * The first entry contains a label indicating what the *positive* direction of the variable represents, e.g. "forward" for `trunk_angle_ap`. 
+  * The second entry contains a label indicating what the *negative* direction of the variable represents, e.g. "backward" for `trunk_angle_ap`. 
 
+  To add directions for `my_new_variable`
+  * Go to the `registerStretchVariableDirections` method of `WalkingDataCustodian`
+  * Add a new conditional statement `if strcmp(this_variable_name, 'my_new_variable') ... end`
+  * In this conditional statement, create a 2 x 1 cell array `stretch_directions_new`
+  * Store labels describing the positive and negative direction of `my_new_variable` in the first and second element of `stretch_directions_new`
+  * If your variable depends on other variables during calculation, check whether the direction information of these variables is as expected.
+    - e.g., we assigned `stretch_directions_new = {'forward'; 'backward'}` for the variable `trunk_angle_ap`.
+    - during the calculation of `trunk_angle_ap `, we used position data from the C7, LPSI and RPSI markers.
+    - assigning "forward" as a positive label for `trunk_angle_ap` assumes that the positive direction of the y-component of each marker also corresponds to "forward"
+    - test whether this assumption, and other similar assumptions are actually true, 
+      - use conditional statements
+      - throw an error if an assumption is violated
+    - refer to the code for details on how to implement this
+  * NOTE: the last step is not strictly necessary for the analysis to work. Rather, it is done for "data hygiene", to ensure that the data is well-documented and understandable at each point throughout the analysis, and to avoid mis-interpretation. If you are in a rush and decide to skip this step, please add a comment with a "TODO" tag that states that this is missing, e.g. `% TODO: check assumptions about directions`
