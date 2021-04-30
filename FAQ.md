@@ -41,6 +41,9 @@ This applies to variables that can be calculated from the existing data, e.g. th
   - trials contain both interesting data, e.g. after a stimulus, and irrelevant data, e.g. wash-out periods between stimuli
   - *stretch* is the unit of data that will be analyzed
   - a stretch of data is usually delimited by gait events, e.g. one (or several) gait cycles from heel-strike to heel-strike
+  - stretches of data are further sub-divided into *bands*
+  - bands are the unit of data that are time-normalized to a pre-set number of data points, usually 101
+  - for gait data, a stretch might be the four gait cycles following a sensory perturbation, subdivided into eight bands, with each *band* representing one step, separated by heel-strikes
 * The gait events are determined in `findStepEvents`
 * Those events that delimit a *stretch* of data for further analysis are identified during `determineStretchesToAnalyze`
 * `processStretchVariables` 
@@ -49,28 +52,40 @@ This applies to variables that can be calculated from the existing data, e.g. th
   - cuts out the *stretches*
   - calculates dependent variables and
   - saves the stretches of data from all trials in a single file in the `results` folder.
+* Most of this functionality is implemented in the `WalkingDataCustodian` class
+  - within this class, data on the *trial* level is referred to as "basic", data on the *stretch* level as "stretch"
 
+To add a new variable `my_new_variable`, you need to do the following things in WalkingDataCustodian
 
+1. Provide information about what data you need to calculate `my_new_variable`. 
+* Go to the `determineVariables` method of `WalkingDataCustodian`
+* Add a new conditional statement `if strcmp(this_variable_name, 'my_new_variable') ... end`
+* In this conditional statement, add all basic variables you need
+  - use the `addBasicVariable` method of the `WalkingDataCustodian` object
+  - the object is accessible via the `this` handle
+  - any basic variable must be load-able via the `loadData` function
+* Add any other stretch variables that you might need to calculate `my_new_variable`
+  - e.g., to calculate the margin of stability, we need the extrapolated center of mass
+* Add `my_new_variable` as a stretch variable
+  - use the `addStretchVariable` method of the `WalkingDataCustodian` object
+  - this lets the WalkingDataCustodian prepare containers that are currently empty, but will be filled with the stretch data later
+* The order matters here, make sure to add variables in order of dependency
 
+2. Implement the calculation of your new variable
+* Go to the `calculateStretchVariables` method of `WalkingDataCustodian`
+* Within the two loops that iterate over the stretches and variables, there is a block of conditional statements for specific variables. Add a new conditional statement `if strcmp(this_variable_name, 'my_new_variable') ... end`
+* In this conditional statement, implement the calculation of `my_new_variable` for the current stretch
+  - here you can access the basic variable data for that stretch using the `getTimeNormalizedData` method, 
+  - e.g. `LANK_y = this.getTimeNormalizedData('marker:LANK_y', this_stretch_times);` will cut out the stretch of data in the "LANK_y" column of `marker_trajectories` specified by `this_stretch_times` and assign it to the variable `LANK_y`
+  - the stretch data will generally either be time-normalized trajectories
+    - e.g. 801 data points in a stretch of data
+    - with 8 bands of 101 data points per band
+    - adjacent bands share the data point at the border
+  - or the stretch data will be discrete, i.e. a single number describing a gait parameter across a band
+    - e.g. 8 data points in a stretch of data
+    - with 8 bands of a 1 data point per band
+  - Assign the result of the calculation to the variable `stretch_data` at the end of the conditional statement
+  - The `WalkingDataCustodian` will then store the newly calculated stretch of `my_new_variable` in the appropriate location.
 
-
-% to add a new variable, you need to do the following things:
-%
-% 1. Provide information about all variables this new one depends upon. Go to the determineVariables function and add a
-% new conditional statement "if this.isVariableToAnalyze('<your new variable name>') ... end". Within the
-% statement, add the basic variables and stretch variables that the new variable depends upon by calling addBasicVariable 
-% and addStretchVariable. The order matters here, make sure for each variable, all dependencies have already been added, 
-% i.e. don't call "this.addBasicVariable('lheel_y')" before "this.addBasicVariable('marker_trajectories')", because 
-% lheel_y depends upon the marker_trajectories.
-%
-% 2. If you added a new basic variable, but is not already available, i.e. one of the outputs of the
-% preprocess scripts, you need to specify how to calculate it. Go to prepareBasicVariables and add a new conditional
-% statement "if strcmp(variable_name, '<your new variable name>')". Within the statement, calculate your new
-% variable, then add it to the variable_data. Also add the corresponding time vector to the time_data.
-%
-% 3. If the variable you want to add is a stretch variable, you need to specify how to calculate it. Go to 
-% calculateStretchVariables and add a new conditional statement "if strcmp(variable_name, '<your new variable name>')".
-% Within the statement, calculate the value of your new variable for a single stretch, depending upon
-% this_stretch_start_time and this_stretch_end_time. Assign that value to the variable "stretch_data".
-
+3. Add directions for your new variable
 
