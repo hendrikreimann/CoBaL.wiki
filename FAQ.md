@@ -108,3 +108,5 @@ To add a new variable `my_new_variable`, you need to do the following things in 
       - throw an error if an assumption is violated
     - refer to the code for details on how to implement this
   * NOTE: the last step is not strictly necessary for the analysis to work. Rather, it is done for "data hygiene", to ensure that the data is well-documented and understandable at each point throughout the analysis, and to avoid mis-interpretation. If you are in a rush and decide to skip this step, please add a comment with a "TODO" tag that states that this is missing, e.g. `% TODO: check assumptions about directions`
+
+4. To actually calculate your new variable for a data set, add the variable name to the `stretch_variables` entry of the `studySettings.txt`.
