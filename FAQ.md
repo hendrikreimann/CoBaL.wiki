@@ -33,6 +33,27 @@ Figure data tables have two types of entries, trajectory data and events, specif
 ***
 ### How do I add a new variable to the analysis?
 
+This applies to variables that can be calculated from the existing data, e.g. the extrapolated center of mass (XCoM), which is calculated from the center of mass position and velocity, and the stance foot position. 
+* Such variables are calculated in the `WalkingDataCustodian` during the `processStretchVariables` step. 
+* This step transforms data from the usual *trials* to *stretches*.
+  - *trial* is the unit of data during the collection by QTM and labview, and during pre-processing
+  - trials usually have a fixed duration, e.g. two minutes of steady state walking
+  - trials contain both interesting data, e.g. after a stimulus, and irrelevant data, e.g. wash-out periods between stimuli
+  - *stretch* is the unit of data that will be analyzed
+  - a stretch of data is usually delimited by gait events, e.g. one (or several) gait cycles from heel-strike to heel-strike
+* The gait events are determined in `findStepEvents`
+* Those events that delimit a *stretch* of data for further analysis are identified during `determineStretchesToAnalyze`
+* `processStretchVariables` 
+  - iterates through the available *trials*
+  - loads the data
+  - cuts out the *stretches*
+  - calculates dependent variables and
+  - saves the stretches of data from all trials in a single file in the `results` folder.
+
+
+
+
+
 % to add a new variable, you need to do the following things:
 %
 % 1. Provide information about all variables this new one depends upon. Go to the determineVariables function and add a
