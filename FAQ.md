@@ -19,7 +19,7 @@
 * Add line(s) with the data you do want to see, e.g. `data, forceplate:copx, copx, 1, 0, 0.9098, 0.1020, 0.2941, 2` to see the CoP_x trajectory
 * Run the eventGui with the modified settings file by calling `eventGui('settings', 'eventGuiSettings_tmp.txt')`
 * Go to the problematic trial and verify the issue, i.e. find the problematic location in the data
-* Set a manual ignore marker by clicking "Add Ignore Marker" in the GUI, then clicking on the problematic trajectory at the time that you want to remove from analysis. An orange circle marker should appear, and the stretch around it should become un-shaded, which means it won't be analyzed.    
+* Set a manual ignore marker by clicking "Add Problem Marker" in the GUI, then clicking on the problematic trajectory at the time that you want to remove from analysis. An orange circle marker should appear, and the stretch around it should become un-shaded, which means it won't be analyzed.    
 * Repeat this until all the bad parts are excluded from the analysis
 4. Re-run the analysis, starting with `processStretchVariables`
 *** 
