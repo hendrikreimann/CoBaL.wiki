@@ -19,7 +19,7 @@ See [Inverse-Kinematics-using-OpenSim](https://github.com/hendrikreimann/CoBaL/w
 ## Self Pacing Analysis
 Optional: extractSelfPacingData
 
-# 2. Extract and process data based on relevant events
+# 2. Extract and data based on relevant events and determine levels of experimental conditions
 At this stage, we start extracting the data that is actually relevant for the analysis, and discard irrelevant data, e.g. during wash-out periods. From this point on, (almost) all results are stored in the analysis folder. 
 
 ## Determine and groom events
@@ -28,15 +28,24 @@ Here we determine events that are relevant for the analysis, like heel-strikes, 
 2. determineStretchesToAnalyze
 3. eventGui
 
-## Analysis and visualization
+# 3. Analysis and visualization
 Here we start extracting data based on the events determined during the last block. The EMG normalization still works on trials and stores data in individual files for each trial in the processed folder. All other steps store data in the analysis/...results.mat file. This file is created by processStretchVariables and edited by the subsequent steps. Which scripts are needed at this stage depends on the paradigm.
+
+## Perturbation experiments 
 1. processEmgNormalization (optional)
 2. processStretchVariables
-4. processStimulusResponse (optional, requires inverse kinematics and a stimulus-response paradigm)
-5. processAnalysisVariables
-6. plotResults
+3. processStimulusResponse (optional, requires inverse kinematics and a stimulus-response paradigm)
+4. processAnalysisVariables
+5. plotResults
 
-## Data export
+## Linear Model Analysis
+1. processStretchVariables
+2. processAnalysisVariables
+3. extractLinearModelVariables
+4. processLinearModels
+5. plotLinearModelResults
+
+# 4. Data export
 These are run from the study folder.
 1. collectPopulationResults
 2. exportResultsDiscrete
