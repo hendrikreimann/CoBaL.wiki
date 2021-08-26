@@ -11,5 +11,10 @@ Setting up MATLAB integration on Windows:
 1. Unzip the Resources folder in your OpenSim installation
 2. In MATLAB, change your working directory to .../Resources/Code/Matlab
 3. Run configureOpenSim.m
-4. Restart MATLAB
-5. Run org.opensim.modeling.opensimCommon.GetVersion() from the MATLAB command line to verify that installation was successful
+4. Add the Opensim bin folder to your Windows path
+* Open the Environment Variables dialog in Windows (search "Environment" in the start menu)
+* Select the "Path" variable and click "Edit"
+* Click "New"
+* Type or browse to the "bin" folder in your OpenSim installation directory and click "Select"
+5. Restart MATLAB
+6. Run org.opensim.modeling.opensimCommon.GetVersion() from the MATLAB command line to verify that installation was successful
