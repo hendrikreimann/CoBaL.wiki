@@ -6,3 +6,10 @@ After importing and pre-processing the data,
 3. `processInverseKinematicsInOpensim` — **this can take hours or even days**, depending on your machine's CPU. Results are saved in .mot format in opensim/inverseKinematics
 4. `processBodyKinematicsInOpensim` — **this can take hours or even days**. Calculates the CoM position of each body segment and the whole body. Results are saved in .sto format in opensim/bodyKinematics
 5. `importFromOpensim` — gets the data back into Matlab format. Data will be saved in processed/..._inverseKinematics.mat
+
+Setting up MATLAB integration on Windows:
+1. Unzip the Resources folder in your OpenSim installation
+2. In MATLAB, change your working directory to .../Resources/Code/Matlab
+3. Run configureOpenSim.m
+4. Restart MATLAB
+5. Run org.opensim.modeling.opensimCommon.GetVersion() from the MATLAB command line to verify that installation was successful
