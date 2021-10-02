@@ -5,6 +5,22 @@
 
 [How do I add a new variable to the analysis?](#how-do-i-add-a-new-variable-to-the-analysis)
 
+***
+
+### How do I fill markers in MATLAB?
+
+The only way to fill a marker is to reconstruct the marker trajectory for one complete trial based on three other markers that share a rigid body segment with the missing one. To do that, you need to add the required information to the subjectSettings.txt, in the form of a `marker_fill_table` entry. The `marker_fill_table` needs to have six columns, two to specify the trial type and number, one to specify the target marker that will be filled and three to specify the source markers that will be used for the rigid body fill. For example
+> marker_fill_table_header: trial_type, trial_number, marker_to_fill, marker_source_1, marker_source_2, marker_source_3\
+> marker_fill_table:\
+> {\
+> &nbsp;&nbsp;  walking, 9, RASI, LASI, LPSI, RPSI\
+> &nbsp;&nbsp;  walking, 12, RASI, LASI, LPSI, RPSI\
+> }
+This will fill the RASI marker in two trials, walking_009 and walking_012, using a rigid body fill based on the LASI, LPSI and RPSI markers. The information in this table will be read and applied during `preprocessMarkerData`. 
+
+Note: the algorithm will use the relation between the specified markers from the static reference trial specified in the subjectSettings.txt, so the static reference trial itself cannot be filled this way.
+
+
 
 ***
 
