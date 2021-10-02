@@ -1,4 +1,6 @@
 # Frequently Asked Questions
+[How do I fill markers in MATLAB?](#how-do-i-fill-markers-in-matlab)
+
 [How can I remove problematic data stretches from the analysis?](#how-can-i-remove-problematic-data-stretches-from-the-analysis)
 
 [How can I show another variable in the eventGui?](#how-can-i-show-another-variable-in-the-event-gui)
