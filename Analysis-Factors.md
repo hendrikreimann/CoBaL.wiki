@@ -14,7 +14,7 @@ Excluding trials: `trials_to_exclude` is an entry in the `subjectSettings.txt` g
 
 ### Plotting
 
-* `condition_to_compare` ...
+* When plotting the data using `plotResults`, you specify one analysis factor that you want to look at for this series of plots, using the entry `condition_to_compare` in the `plotSettings.txt`. Then `plotResults` will organize the data so that plots from different levels of the specified condition will be plotted in the same figure. E.g., assume you have two factors with two levels each, *direction* (LEFT, RIGHT) and *amplitude* (LOW, HIGH), and specify `condition_to_compare: direction`. Then `plotResults` will create two figures. One figure will have all the data for *amplitude* LOW, the other figure will have all data for *amplitude* HIGH. In each figure, the data for *direction* LEFT will be plotted in one color and the data for *direction* right in another color, so that you can directly compare the effect of the *direction* factor. Colors can be specified with the `colors` table in the `plotSettings.txt`.
 
 * `conditions_to_ignore` is an entry in the `plotSettings.txt`, given as a list of conditions that will be ...
 
