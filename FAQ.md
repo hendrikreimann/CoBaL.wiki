@@ -1,4 +1,7 @@
 # Frequently Asked Questions
+
+[How do I install the CoBaL code?](#how-do-i-install-the-cobal-code)
+
 [How do I fill markers in MATLAB?](#how-do-i-fill-markers-in-matlab)
 
 [How can I remove problematic data stretches from the analysis?](#how-can-i-remove-problematic-data-stretches-from-the-analysis)
@@ -7,7 +10,15 @@
 
 [How do I add a new variable to the analysis?](#how-do-i-add-a-new-variable-to-the-analysis)
 
+
 ***
+
+### How do I install the CoBaL code?
+1. Create a new repository in sourcetree. Use the "Clone from URL" option. For the source URL, go to github.com/hendrikreimann/cobal, click the green "code" button and copy the URL. Select a suitable location on your local hard disk for the repository. Ideally this should be the actual hard disk, not a cloud drive.
+2. If the code you want is in a branch, check out that branch from the remote: Unfold the remote branches by clicking the triangle next to the remote in the sidebar, then double-click the branch you need.
+3. In MATLAB, add the location of the newly installed CoBaL code to the path by clicking "Home --> Set Path", then "Add With Subfolders" and select the "code" subfolder of CoBaL.
+
+Sometimes things might have gotten messed up. To create a clean slate, remove all instances of CoBaL code from your disk. Delete any CoBaL repository links you might have in Sourcetree. Remove all entries related to CoBaL code from the MATLAB path (Home --> Set Path). Now re-install following the steps above.
 
 ### How do I fill markers in MATLAB?
 
