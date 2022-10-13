@@ -39,6 +39,11 @@ Here we start extracting data based on the events determined during the last blo
 4. processLinearModels
 5. plotLinearModelResults
 
+For group analysis
+1. collectLinearModelGroupResults
+2. plotLinearModelGroupResults
+3. exportLinearModelGroupResults
+
 # 4. Data export
 These are run from the study folder.
 1. collectPopulationResults
