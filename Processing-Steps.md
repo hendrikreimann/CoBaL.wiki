@@ -33,11 +33,12 @@ Here we start extracting data based on the events determined during the last blo
 5. plotResults
 
 ## Linear Model Analysis
-1. processStretchVariables
-2. processAnalysisVariables
-3. extractLinearModelVariables
-4. processLinearModels
-5. plotLinearModelResults
+1. extractSelfPacingData
+2. processStretchVariables
+3. processAnalysisVariables
+4. extractLinearModelVariables
+5. processLinearModels
+6. plotLinearModelResults
 
 For group analysis
 1. collectLinearModelGroupResults
